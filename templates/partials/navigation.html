@@ -1,0 +1,15 @@
+<a href="{{ cms.links.createUrl('/magazin') }}"{% if node.meta.section == 'magazin' %} aria-current="page"{% endif %}>Magazin</a>
+<a href="{{ cms.links.createUrl('/wohnen') }}"{% if node.meta.section == 'wohnen' %} class="is-current"{% if node.meta.template == 'listing.html' %} aria-current="page"{% endif %}{% endif %}>Wohnen</a>
+<a href="{{ cms.links.createUrl('/selbermachen') }}"{% if node.meta.section == 'selbermachen' %} class="is-current"{% if node.meta.template == 'listing.html' %} aria-current="page"{% endif %}{% endif %}>Selbermachen</a>
+<a href="{{ cms.links.createUrl('/rezepte') }}"{% if node.meta.section == 'rezepte' %} class="is-current"{% if node.meta.template == 'listing.html' %} aria-current="page"{% endif %}{% endif %}>Rezepte</a>
+<a href="{{ cms.links.createUrl('/freizeit') }}"{% if node.meta.section == 'freizeit' %} class="is-current"{% if node.meta.template == 'listing.html' %} aria-current="page"{% endif %}{% endif %}>Freizeit</a>
+<a href="{{ cms.links.createUrl('/alltag') }}"{% if node.meta.section == 'alltag' %} class="is-current"{% if node.meta.template == 'listing.html' %} aria-current="page"{% endif %}{% endif %}>Alltag</a>
+<details class="season-menu">
+  <summary{% if node.meta.section == 'jahreszeiten' %} class="is-current"{% endif %}>Jahreszeiten</summary>
+  <div class="season-options">
+    <a href="{{ cms.links.createUrl('/jahreszeiten') }}">Alle Jahreszeiten</a>
+    {% for item in seasons %}
+      <a href="{{ cms.links.createUrl(item.path) }}"{% if item.meta.season == node.meta.season %} aria-current="page"{% endif %}>{{ item.meta.title }}</a>
+    {% endfor %}
+  </div>
+</details>

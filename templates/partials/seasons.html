@@ -1,0 +1,11 @@
+{% assign seasons = cms.query.create().where('template','season.html').orderby('seasonOrder').asc().get() %}
+<div class="season-tiles">
+  {% for item in seasons %}
+    {% if item.meta.season != node.meta.season %}
+      <a class="season-tile" data-season="{{ item.meta.season }}" href="{{ cms.links.createUrl(item.path) }}">
+        <img src="{{ cms.links.createUrl('/assets/' + item.meta.featuredImage) }}" loading="lazy" alt="" width="360" height="200">
+        <span>{{ item.meta.title }}</span>
+      </a>
+    {% endif %}
+  {% endfor %}
+</div>

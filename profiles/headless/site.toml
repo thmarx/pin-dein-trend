@@ -1,0 +1,5 @@
+[modules]
+active = ["api-module"]
+
+[api]
+whitelist = ["meta.*", "title"]

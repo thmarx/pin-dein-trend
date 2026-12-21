@@ -1,0 +1,6 @@
+[modules]
+active = ["ui-module"]
+
+# ui manager application configuration
+[ui]
+force2fa = false                    # force 2fa for all users

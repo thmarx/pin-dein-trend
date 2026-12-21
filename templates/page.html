@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<article {% if MANAGER %}{{ ext.ui.toolbar("main", "main", ["editContent", "editAttributes"], {"form": "main"}) | raw }}{% endif %}>
+  <header class="shell page-heading">
+    <h1>{{ node.meta.title }}</h1>
+    {% if node.meta.description %}<p>{{ node.meta.description }}</p>{% endif %}
+  </header>
+  <div class="shell"><div class="prose">{{ node.content | raw }}</div></div>
+</article>
+{% endblock %}

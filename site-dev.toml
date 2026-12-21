@@ -1,0 +1,4 @@
+# site configuration for dev environment
+
+hostname = [ "localhost" ]           # hostnames for this site, used for request matching
+

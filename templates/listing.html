@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="shell page-heading" {% if MANAGER %}{{ ext.ui.toolbar("main", "main", ["editAttributes"], {"form": "main"}) | raw }}{% endif %}>
+  {% if node.meta.section != 'magazin' %}
+    <a class="back-link" href="{{ cms.links.createUrl('/magazin') }}"><span aria-hidden="true">←</span> Alle Artikel</a>
+  {% endif %}
+  <h1>{{ node.meta.title }}</h1>
+  <p>{{ node.meta.description }}</p>
+</header>
+{% assign pageNumber = requestContext.getQueryParameter('page', '1') %}
+{% if !(pageNumber =~ '^[1-9][0-9]{0,5}$') %}
+  {% assign pageNumber = '1' %}
+{% endif %}
+{% assign page = cms.nodeList.from(node.meta.source).sort('publish_date').reverse(true).page(pageNumber).size(12).list() %}
+{% if page.page > page.totalPages and page.totalPages > 0 %}
+  {% assign page = cms.nodeList.from(node.meta.source).sort('publish_date').reverse(true).page(page.totalPages).size(12).list() %}
+{% endif %}
+<section class="shell listing" aria-labelledby="listing-heading">
+  <h2 id="listing-heading" class="visually-hidden">Beiträge</h2>
+  {% if page.totalItems > 0 %}
+    <div class="article-grid">
+      {% for entry in page.items %}
+        {% include "partials/article-card.html" %}
+      {% endfor %}
+    </div>
+    {% if page.totalPages > 1 %}
+      <nav class="pagination" aria-label="Weitere Seiten">
+        {% if page.page > 1 %}<a class="text-link" href="{% if page.page == 2 %}{{ cms.links.createUrl(node.properties.url) }}{% else %}?page={{ page.page | minus(1) }}{% endif %}">← Zurück</a>{% endif %}
+        <span>Seite {{ page.page }} von {{ page.totalPages }}</span>
+        {% if page.page < page.totalPages %}<a class="text-link" href="?page={{ page.page | plus(1) }}">Weiter →</a>{% endif %}
+      </nav>
+    {% endif %}
+  {% else %}
+    <p>Hier erscheinen die nächsten Artikel zu diesem Thema.</p>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <g transform="rotate(20 60 60)">
+    <clipPath id="egg"><path id="shape" d="M60 7C26 7-10 112 60 112S94 7 60 7"/></clipPath>
+    <use href="#shape" fill="#ffcd52"/>
+    <g clip-path="url(#egg)" fill="none" stroke-width="10">
+      <path stroke="#a455d1" d="M8 40Q60 57 112 40M8 77Q60 94 112 77"/>
+      <path stroke="#e84f82" stroke-dasharray="1 17" stroke-linecap="round" d="M24 61Q60 72 106 60"/>
+    </g>
+  </g>
+</svg>

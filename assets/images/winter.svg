@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <g stroke="#4164cc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path id="axis" d="M60 6V114M46 17L60 31L74 17M46 103L60 89L74 103"/>
+    <use href="#axis" transform="rotate(60 60 60)"/><use href="#axis" transform="rotate(-60 60 60)"/>
+  </g>
+  <circle cx="60" cy="60" r="10" fill="#97ecff"/>
+</svg>

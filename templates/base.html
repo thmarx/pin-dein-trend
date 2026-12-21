@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de" data-theme="{{ node.meta.getOrDefault('seasonalTheme', 'auto') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <script src="{{ cms.links.createUrl('/assets/js/themes.js') }}"></script>
+  <title>{{ node.meta.getOrDefault("seo.title", node.meta.getOrDefault("title", "Dein-Trend")) }}</title>
+  <meta name="description" content="{{ node.meta.getOrDefault('seo.description', node.meta.getOrDefault('description', 'Ideen für Wohnen, Selbermachen und Genuss.')) }}">
+  {% if node.meta.template != 'error.html' %}
+    {% assign canonical = site.properties.baseUrl() + node.properties.url %}
+    {% if node.meta.template == 'listing.html' %}
+      {% assign requested = requestContext.getQueryParameter('page', '1') %}
+      {% if requested =~ '^[1-9][0-9]{0,5}$' and requested != '1' %}
+        {% assign pages = cms.nodeList.from(node.meta.source).page(requested).size(12).list() %}
+        {% if pages.totalPages > 1 %}
+          {% if pages.page > pages.totalPages %}
+            {% assign canonical = canonical + '?page=' + pages.totalPages %}
+          {% else %}
+            {% assign canonical = canonical + '?page=' + pages.page %}
+          {% endif %}
+        {% endif %}
+      {% endif %}
+    {% endif %}
+    <link rel="canonical" href="{{ canonical }}">
+  {% endif %}
+  <link rel="icon" href="{{ cms.links.createUrl('/assets/images/dein-trend.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ cms.links.createUrl('/assets/css/site.css') }}">
+  {% if MANAGER %}
+    <script src="{{ cms.links.createUrl('/manager/js/manager-inject.js') }}"></script>
+    <link rel="stylesheet" href="{{ cms.links.createUrl('/manager/css/manager-inject.css') }}">
+  {% endif %}
+</head>
+<body>
+  {% assign seasons = cms.query.create().where('template','season.html').orderby('seasonOrder').asc().get() %}
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="brand" href="{{ cms.links.createUrl('/') }}" aria-label="Dein-Trend – Startseite">dein-trend<span>.</span></a>
+      <nav class="desktop-nav" aria-label="Hauptnavigation">
+        {% include "partials/navigation.html" %}
+      </nav>
+      <details class="mobile-nav">
+        <summary aria-label="Menü"><span class="menu-icon" aria-hidden="true"><i></i><i></i></span></summary>
+        <nav aria-label="Hauptnavigation">
+          {% include "partials/navigation.html" %}
+          <a href="{{ cms.links.createUrl('/ueber') }}"{% if node.meta.section == 'ueber' %} aria-current="page"{% endif %}>Über das Magazin</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="inhalt" tabindex="-1">{% block content %}{{ node.content | raw }}{% endblock %}</main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <a class="brand" href="{{ cms.links.createUrl('/') }}" aria-label="Dein-Trend – Startseite">dein-trend<span>.</span></a>
+        <p>Ideen für deinen Alltag.</p>
+      </div>
+      <nav aria-label="Fußnavigation">
+        <a href="{{ cms.links.createUrl('/magazin') }}">Alle Artikel</a>
+        <a href="{{ cms.links.createUrl('/ueber') }}">Über das Magazin</a>
+        <a href="#inhalt">Nach oben <span aria-hidden="true">↑</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="shell home-lead" {% if MANAGER %}{{ ext.ui.toolbar("main", "main", ["editAttributes"], {"form": "main"}) | raw }}{% endif %}>
+  <div class="hero season-hero">
+    <div class="hero-copy">
+      <a class="back-link" href="{{ cms.links.createUrl('/jahreszeiten') }}">← Alle Jahreszeiten</a>
+      <h1>{{ node.meta.getOrDefault("heading", node.meta.title) }}</h1>
+      <p class="hero-description">{{ node.meta.description }}</p>
+    </div>
+    {% if node.meta.featuredImage %}
+      <div class="hero-image">
+        <img src="{{ cms.links.createUrl('/assets/' + node.meta.featuredImage) }}" alt="{{ node.meta.imageAlt }}" width="1100" height="733" fetchpriority="high">
+        <span class="season-art" aria-hidden="true"></span>
+      </div>
+    {% endif %}
+  </div>
+</header>
+
+{% assign stories = cms.query.create().where('template','article.html').whereContains('taxonomy.tags', node.meta.season).orderby('publish_date').desc().get() %}
+{% if stories.size() > 4 %}
+  <section class="shell section season-group">
+    <h2>Wohnen und Freizeit</h2>
+    <div class="article-grid">
+      {% for entry in stories %}
+        {% if entry.meta.section != 'rezepte' and !entry.meta.getOrDefault('taxonomy.tags', []).contains('jahresanfang') %}
+          {% include "partials/article-card.html" %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  <section class="shell section season-group">
+    <h2>Rezepte der Saison</h2>
+    <div class="article-grid">
+      {% for entry in stories %}
+        {% if entry.meta.section == 'rezepte' %}{% include "partials/article-card.html" %}{% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  <section class="shell section season-group">
+    <h2>Zum Jahresanfang</h2>
+    <div class="article-grid">
+      {% for entry in stories %}
+        {% if entry.meta.section != 'rezepte' and entry.meta.getOrDefault('taxonomy.tags', []).contains('jahresanfang') %}
+          {% include "partials/article-card.html" %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+{% else %}
+  <section class="shell section season-group">
+    <h2>Ideen und Rezepte</h2>
+    <div class="article-grid">
+      {% for entry in stories %}{% include "partials/article-card.html" %}{% endfor %}
+    </div>
+  </section>
+{% endif %}
+<section class="shell section season-more">
+  <h2>Weitere Jahreszeiten</h2>
+  {% include "partials/seasons.html" %}
+</section>
+{% endblock %}

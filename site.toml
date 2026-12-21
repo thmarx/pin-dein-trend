@@ -1,0 +1,4 @@
+id = "outdoor"
+hostname = [ "localhost", "127.0.0.1" ]
+baseurl = "http://localhost:2020"
+context_path = "/"

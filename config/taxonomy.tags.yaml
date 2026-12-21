@@ -1,0 +1,36 @@
+---
+values:
+  - id: einrichtung
+    title: Einrichtung
+  - id: papier
+    title: Papier
+  - id: backen
+    title: Backen
+  - id: deko
+    title: Deko
+  - id: winter
+    title: Winter
+  - id: jahresanfang
+    title: Jahresanfang
+  - id: ziele
+    title: Ziele
+  - id: ernaehrung
+    title: Ernährung
+  - id: freizeit
+    title: Freizeit
+  - id: ostern
+    title: Ostern
+  - id: fruehling
+    title: Frühling
+  - id: sommer
+    title: Sommer
+  - id: herbst
+    title: Herbst
+  - id: pasta
+    title: Pasta
+  - id: salat
+    title: Salat
+  - id: suppe
+    title: Suppe
+  - id: weihnachten
+    title: Weihnachten

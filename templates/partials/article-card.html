@@ -1,0 +1,16 @@
+<article class="article-card">
+  <a class="card-link" href="{{ cms.links.createUrl(entry.path) }}">
+    {% if entry.meta.featuredImage %}
+      <div class="card-image">
+        <img src="{{ cms.links.createUrl('/assets/' + entry.meta.featuredImage) }}" alt="{{ entry.meta.imageAlt }}" width="1000" height="667" loading="lazy" decoding="async">
+        <span class="eyebrow">{{ entry.meta.category }}</span>
+      </div>
+    {% endif %}
+    <div class="card-copy">
+      {% if !entry.meta.featuredImage %}<p class="eyebrow">{{ entry.meta.category }}</p>{% endif %}
+      <h3>{{ entry.meta.title }}</h3>
+      <p class="card-description">{{ entry.meta.description }}</p>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </div>
+  </a>
+</article>

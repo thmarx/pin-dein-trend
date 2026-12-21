@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="article-page" {% if MANAGER %}{{ ext.ui.toolbar("main", "main", ["editContent", "editAttributes"], {"form": "main"}) | raw }}{% endif %}>
+  <header class="shell article-heading">
+    <a class="back-link" href="{{ cms.links.createUrl('/' + node.meta.section) }}"><span aria-hidden="true">←</span> {{ node.meta.category }}</a>
+    <h1>{{ node.meta.title }}</h1>
+    <p>{{ node.meta.description }}</p>
+    {% if node.meta.readTime %}<span class="article-time">{{ node.meta.readTime }} Min. Lesezeit</span>{% endif %}
+  </header>
+  {% if node.meta.featuredImage %}
+    <figure class="shell article-figure">
+      <img src="{{ cms.links.createUrl('/assets/' + node.meta.featuredImage) }}" alt="{{ node.meta.imageAlt }}" width="1000" height="667" fetchpriority="high"
+        {% if MANAGER %}{{ ext.ui.mediaToolbar(["select"], {"uri": node.uri, "element": "featuredImage"}) | raw }}{% endif %}>
+      {% if node.meta.imageCaption %}<figcaption>{{ node.meta.imageCaption }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+  <div class="shell"><div class="prose">{{ node.content | raw }}</div></div>
+</article>
+{% assign related = cms.nodeList.from('/*/*').sort('publish_date').reverse(true).page(1).size(3).list() %}
+{% if related.totalItems > 1 %}
+<section class="shell section related" aria-labelledby="related-heading">
+  <div class="section-heading">
+    <h2 id="related-heading">Weiterlesen</h2>
+    <a class="text-link" href="{{ cms.links.createUrl('/magazin') }}">Alle Artikel <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="article-grid">
+    {% for entry in related.items %}
+      {% if entry.path != cms.links.createUrl(node.properties.url) %}{% include "partials/article-card.html" %}{% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}
