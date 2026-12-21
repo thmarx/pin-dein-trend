@@ -34,3 +34,17 @@ values:
     title: Suppe
   - id: weihnachten
     title: Weihnachten
+  - id: offline
+    title: Offline
+  - id: kreativ
+    title: Kreativ
+  - id: ordnung
+    title: Ordnung
+  - id: wohnen
+    title: Wohnen
+  - id: gewohnheiten
+    title: Gewohnheiten
+  - id: familie
+    title: Familie
+  - id: zu-zweit
+    title: Zu zweit
