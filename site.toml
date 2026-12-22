@@ -1,4 +1,7 @@
-id = "outdoor"
-hostname = [ "localhost", "127.0.0.1" ]
-baseurl = "http://localhost:2020"
+id = "dein-trend"
+hostname = [ "dein-trend.de" ]
+baseurl = "https://dein-trend.de"
 context_path = "/"
+
+[modules]
+active = [ "seo-module" ]

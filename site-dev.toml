@@ -1,4 +1,4 @@
-# site configuration for dev environment
+# site configuration for dev environment         # hostnames for this site, used for request matching
 
-hostname = [ "localhost" ]           # hostnames for this site, used for request matching
-
+hostname = [ "localhost", "127.0.0.1" ]
+baseurl = "http://localhost:2020"
