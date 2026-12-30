@@ -14,6 +14,7 @@ aliases:
   - /magazin/rezepte/kuerbissuppe-mit-apfel
   - /magazin/rezepte/kuerbissuppe-mit-apfel/
 status: published
+published: true
 publish_date: 2026-12-21 12:11:00
 taxonomy:
   tags: [herbst, suppe]

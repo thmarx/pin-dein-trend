@@ -14,6 +14,7 @@ aliases:
   - /magazin/jahreszeiten/ideen-fuer-dunkle-winterabende
   - /magazin/jahreszeiten/ideen-fuer-dunkle-winterabende/
 status: published
+published: true
 publish_date: 2026-12-21 12:17:00
 taxonomy:
   tags: [winter, papier, freizeit]

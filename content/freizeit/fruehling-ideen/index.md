@@ -11,6 +11,7 @@ featuredImage: images/fruehling-ideen.jpg
 imageAlt: Blauer Klappstuhl und Narzissen unter einem blühenden Baum im Garten.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:50:00
 taxonomy:
   tags: [fruehling, freizeit]

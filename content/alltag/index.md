@@ -5,6 +5,7 @@ template: listing.html
 section: alltag
 source: /alltag/*
 status: published
+published: true
 seo:
   title: Ideen für den Alltag und neue Gewohnheiten | Dein-Trend
 ---

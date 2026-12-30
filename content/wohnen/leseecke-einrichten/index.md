@@ -16,6 +16,7 @@ aliases:
   - /magazin/wohnen/leseecke-gemuetlich-einrichten
   - /magazin/wohnen/leseecke-gemuetlich-einrichten/
 status: published
+published: true
 publish_date: 2026-12-03 09:00:00
 taxonomy:
   tags: [einrichtung, winter]

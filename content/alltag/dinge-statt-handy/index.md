@@ -11,6 +11,7 @@ featuredImage: images/dinge-statt-handy.jpg
 imageAlt: Skizzenbuch mit einer gezeichneten Birne neben Bleistift, Kaffeetasse und umgedrehtem Handy.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:59:00
 taxonomy:
   tags: [freizeit, offline]

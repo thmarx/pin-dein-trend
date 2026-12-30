@@ -14,6 +14,7 @@ aliases:
   - /magazin/jahreszeiten/ostereiersuche-draussen
   - /magazin/jahreszeiten/ostereiersuche-draussen/
 status: published
+published: true
 publish_date: 2026-12-21 12:16:00
 taxonomy:
   tags: [ostern, fruehling, freizeit]

@@ -3,6 +3,7 @@ title: Dein-Trend
 description: Ideen für dein Zuhause, zum Selbermachen und für das, was gerade Saison hat.
 template: home.html
 status: published
+published: true
 featurePath: /wohnen/leseecke-einrichten
 featureLabel: Wohnen im Winter
 seo:

@@ -8,6 +8,7 @@ aliases:
   - /magazin/wohnen
   - /magazin/wohnen/
 status: published
+published: true
 seo:
   title: Wohnideen für dein Zuhause | Dein-Trend
   description: Ideen für Beleuchtung, Einrichtung und Dekoration, die sich auch auf kleinem Raum ausprobieren lassen.

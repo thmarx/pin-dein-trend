@@ -3,6 +3,7 @@ title: Impressum
 template: page.html
 section: impressum
 status: published
+published: true
 seo:
   title: Impressum | Dein-Trend
   description: Anbieter, Kontakt und redaktionelle Verantwortung für dein-trend.de.

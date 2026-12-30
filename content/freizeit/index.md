@@ -5,6 +5,7 @@ template: listing.html
 section: freizeit
 source: /freizeit/*
 status: published
+published: true
 seo:
   title: Freizeitideen für drinnen und draußen | Dein-Trend
 ---

@@ -14,6 +14,7 @@ aliases:
   - /magazin/rezepte/wassermelonen-feta-salat
   - /magazin/rezepte/wassermelonen-feta-salat/
 status: published
+published: true
 publish_date: 2026-12-21 12:12:00
 taxonomy:
   tags: [sommer, salat]

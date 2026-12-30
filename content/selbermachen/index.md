@@ -8,6 +8,7 @@ aliases:
   - /magazin/selbermachen
   - /magazin/selbermachen/
 status: published
+published: true
 seo:
   title: Ideen und Anleitungen zum Selbermachen | Dein-Trend
   description: DIY-Projekte mit Papier, Stoff und einfachen Materialien. Schritt für Schritt erklärt.

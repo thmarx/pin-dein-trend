@@ -11,6 +11,7 @@ featuredImage: images/romantische-winterdates.jpg
 imageAlt: Zwei Menschen gehen Hand in Hand durch eine verschneite Gasse im Abendlicht.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:52:00
 taxonomy:
   tags: [winter, freizeit, zu-zweit]

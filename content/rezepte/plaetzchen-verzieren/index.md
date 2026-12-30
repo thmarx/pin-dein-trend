@@ -14,6 +14,7 @@ aliases:
   - /magazin/rezepte/plaetzchen-verzieren
   - /magazin/rezepte/plaetzchen-verzieren/
 status: published
+published: true
 publish_date: 2026-12-21 16:00:00
 taxonomy:
   tags: [winter, backen, weihnachten]

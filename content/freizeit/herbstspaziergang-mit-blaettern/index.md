@@ -14,6 +14,7 @@ aliases:
   - /magazin/jahreszeiten/herbstspaziergang-mit-blaettern
   - /magazin/jahreszeiten/herbstspaziergang-mit-blaettern/
 status: published
+published: true
 publish_date: 2026-12-21 12:14:00
 taxonomy:
   tags: [herbst, freizeit, papier]

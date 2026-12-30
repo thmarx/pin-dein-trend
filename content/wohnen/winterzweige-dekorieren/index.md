@@ -13,6 +13,7 @@ aliases:
   - /magazin/jahreszeiten/winterzweige-dekorieren
   - /magazin/jahreszeiten/winterzweige-dekorieren/
 status: published
+published: true
 publish_date: 2026-12-06 09:00:00
 taxonomy:
   tags: [deko, winter]

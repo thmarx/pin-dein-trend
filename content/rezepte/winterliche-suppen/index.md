@@ -11,6 +11,7 @@ featuredImage: images/winterliche-suppen.jpg
 imageAlt: Drei Schalen mit orangefarbener Suppe, Kartoffel-Lauch-Suppe und roter Linsensuppe neben Brot.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:51:00
 taxonomy:
   tags: [winter, suppe]

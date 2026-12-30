@@ -11,6 +11,7 @@ featuredImage: images/kleine-gewohnheiten.jpg
 imageAlt: Frau am Frühstückstisch mit aufgeschlagenem Planer, Wasserglas und Äpfeln.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:56:00
 taxonomy:
   tags: [ziele, gewohnheiten]

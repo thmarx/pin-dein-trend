@@ -4,6 +4,7 @@ description: Ein deutschsprachiges Magazin für Ideen, die sich im Alltag auspro
 template: page.html
 section: ueber
 status: published
+published: true
 seo:
   title: Über das Magazin | Dein-Trend
   description: Worum es bei Dein-Trend geht, von Wohnideen und Projekten zum Selbermachen bis zu saisonalen Rezepten.

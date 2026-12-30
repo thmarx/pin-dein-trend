@@ -11,6 +11,7 @@ featuredImage: images/beschaeftigungsideen-kinder.jpg
 imageAlt: Kind spielt mit einem gelben Auto in einer Stadt aus Papphäusern.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:53:00
 taxonomy:
   tags: [familie, freizeit, kreativ]

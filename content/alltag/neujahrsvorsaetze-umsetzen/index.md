@@ -14,6 +14,7 @@ aliases:
   - /magazin/jahreszeiten/neujahrsvorsaetze-umsetzen
   - /magazin/jahreszeiten/neujahrsvorsaetze-umsetzen/
 status: published
+published: true
 publish_date: 2026-12-21 12:19:00
 taxonomy:
   tags: [jahresanfang, ziele, winter]

@@ -11,6 +11,7 @@ featuredImage: images/wintersonntag-ideen.jpg
 imageAlt: Frühstückstablett und aufgeschlagenes Buch am Fenster mit Blick auf verschneite Dächer.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:55:00
 taxonomy:
   tags: [winter, freizeit]

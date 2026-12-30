@@ -12,6 +12,7 @@ aliases:
   - /jahreszeiten/winter
   - /jahreszeiten/winter/
 status: published
+published: true
 seasonOrder: 4
 seo:
   title: "Winter – Winterrezepte, Wohnideen und Zeit für Neues | Dein-Trend"

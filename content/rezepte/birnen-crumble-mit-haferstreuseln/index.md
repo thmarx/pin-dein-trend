@@ -13,6 +13,7 @@ aliases:
   - /magazin/rezepte/birnen-crumble-mit-haferstreuseln
   - /magazin/rezepte/birnen-crumble-mit-haferstreuseln/
 status: published
+published: true
 publish_date: 2026-12-08 09:00:00
 taxonomy:
   tags: [backen, herbst, winter]

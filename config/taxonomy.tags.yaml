@@ -16,6 +16,8 @@ values:
     title: Ziele
   - id: ernaehrung
     title: Ernährung
+  - id: longevity
+    title: Longevity
   - id: freizeit
     title: Freizeit
   - id: ostern

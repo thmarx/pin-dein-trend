@@ -12,6 +12,7 @@ aliases:
   - /jahreszeiten/herbst
   - /jahreszeiten/herbst/
 status: published
+published: true
 seasonOrder: 3
 seo:
   title: "Herbst – Herbstspaziergänge, Bastelideen und Rezepte | Dein-Trend"

@@ -12,6 +12,7 @@ aliases:
   - /jahreszeiten/fruehling
   - /jahreszeiten/fruehling/
 status: published
+published: true
 seasonOrder: 1
 seo:
   title: "Frühlingsideen für draußen und frische Rezepte | Dein-Trend"

@@ -12,6 +12,7 @@ aliases:
   - /jahreszeiten/sommer
   - /jahreszeiten/sommer/
 status: published
+published: true
 seasonOrder: 2
 seo:
   title: "Sommer – Ausflüge, Picknick und sommerliche Rezepte | Dein-Trend"

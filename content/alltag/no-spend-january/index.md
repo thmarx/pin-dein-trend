@@ -11,6 +11,7 @@ featuredImage: images/no-spend-january.jpg
 imageAlt: Offenes Portemonnaie mit Münzen neben einem Einkaufsnetz mit Gemüse und Brot.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:54:00
 taxonomy:
   tags: [winter, jahresanfang, gewohnheiten]

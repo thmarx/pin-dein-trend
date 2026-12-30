@@ -14,6 +14,7 @@ aliases:
   - /magazin/jahreszeiten/abnehmen-ohne-crashdiaet
   - /magazin/jahreszeiten/abnehmen-ohne-crashdiaet/
 status: published
+published: true
 publish_date: 2026-12-21 12:18:00
 taxonomy:
   tags: [jahresanfang, ernaehrung, winter]

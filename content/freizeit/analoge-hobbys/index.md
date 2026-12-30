@@ -11,6 +11,7 @@ featuredImage: images/analoge-hobbys.jpg
 imageAlt: Stickrahmen mit bunten Wiesenblumen, Garn und Schere auf grünem Stoff.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:58:00
 taxonomy:
   tags: [freizeit, offline, kreativ]

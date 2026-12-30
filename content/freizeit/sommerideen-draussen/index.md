@@ -14,6 +14,7 @@ aliases:
   - /magazin/jahreszeiten/sommerideen-draussen
   - /magazin/jahreszeiten/sommerideen-draussen/
 status: published
+published: true
 publish_date: 2026-12-21 12:15:00
 taxonomy:
   tags: [sommer, freizeit]

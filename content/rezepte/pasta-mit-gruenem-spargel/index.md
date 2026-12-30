@@ -14,6 +14,7 @@ aliases:
   - /magazin/rezepte/pasta-mit-gruenem-spargel
   - /magazin/rezepte/pasta-mit-gruenem-spargel/
 status: published
+published: true
 publish_date: 2026-12-21 12:13:00
 taxonomy:
   tags: [fruehling, pasta]

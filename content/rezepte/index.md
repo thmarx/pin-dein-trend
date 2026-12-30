@@ -8,6 +8,7 @@ aliases:
   - /magazin/rezepte
   - /magazin/rezepte/
 status: published
+published: true
 seo:
   title: Rezepte für die Jahreszeiten | Dein-Trend
   description: Saisonale Rezeptideen mit Zutaten, Mengen und klaren Schritten für den Alltag.

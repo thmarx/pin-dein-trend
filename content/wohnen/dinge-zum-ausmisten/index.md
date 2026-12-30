@@ -11,6 +11,7 @@ featuredImage: images/dinge-zum-ausmisten.jpg
 imageAlt: Geöffneter Karton mit Büchern, Vase und gestreiftem Pullover vor einem Regal.
 imageCaption: KI-generiertes Motiv
 status: published
+published: true
 publish_date: 2026-12-21 16:57:00
 taxonomy:
   tags: [ordnung, wohnen]
